@@ -1,0 +1,205 @@
+{
+  "result_count": 40,
+  "genres": [
+    {
+      "genre_id": 6018,
+      "name": "Books",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6000,
+      "name": "Business",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6026,
+      "name": "Developer Tools",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6017,
+      "name": "Education",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6016,
+      "name": "Entertainment",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6015,
+      "name": "Finance",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6023,
+      "name": "Food & Drink",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6014,
+      "name": "Games",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6013,
+      "name": "Health & Fitness",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6012,
+      "name": "Lifestyle",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6021,
+      "name": "Magazines & Newspapers",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6020,
+      "name": "Medical",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6011,
+      "name": "Music",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6010,
+      "name": "Navigation",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6009,
+      "name": "News",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6008,
+      "name": "Photo & Video",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6007,
+      "name": "Productivity",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6006,
+      "name": "Reference",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6024,
+      "name": "Shopping",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6005,
+      "name": "Social Networking",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6004,
+      "name": "Sports",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6003,
+      "name": "Travel",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6002,
+      "name": "Utilities",
+      "parent_id": null
+    },
+    {
+      "genre_id": 6001,
+      "name": "Weather",
+      "parent_id": null
+    },
+    {
+      "genre_id": 7001,
+      "name": "Games/Action",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7002,
+      "name": "Games/Adventure",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7004,
+      "name": "Games/Board",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7005,
+      "name": "Games/Card",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7006,
+      "name": "Games/Casino",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7003,
+      "name": "Games/Casual",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7009,
+      "name": "Games/Family",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7011,
+      "name": "Games/Music",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7012,
+      "name": "Games/Puzzle",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7013,
+      "name": "Games/Racing",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7014,
+      "name": "Games/Role Playing",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7015,
+      "name": "Games/Simulation",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7016,
+      "name": "Games/Sports",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7017,
+      "name": "Games/Strategy",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7018,
+      "name": "Games/Trivia",
+      "parent_id": 6014
+    },
+    {
+      "genre_id": 7019,
+      "name": "Games/Word",
+      "parent_id": 6014
+    }
+  ]
+}
