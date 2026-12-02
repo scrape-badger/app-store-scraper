@@ -246,7 +246,48 @@
       "five_star": 4747679
     },
     "has_in_app_purchases": true,
-    "in_app_purchases": [],
+    "in_app_purchases": [
+      {
+        "name": "Barrel of Gems (1200)",
+        "price": "$4.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$9.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$83.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$119.99"
+      },
+      {
+        "name": "Cart of Gems (3000)",
+        "price": "$9.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$12.99"
+      },
+      {
+        "name": "Cart of Gems (6500)",
+        "price": "$19.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$95.99"
+      },
+      {
+        "name": "Chest of Gems",
+        "price": "$0.99"
+      },
+      {
+        "name": "Super Duolingo",
+        "price": "$119.99"
+      }
+    ],
     "iphone_screenshots": [
       {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/ef/30/6eef3023-de04-3b29-21f8-a993245b9abd/iPhone6.5_-_Default_-_first_screen_adapt_Var_2_01.jpg/1242x2688bb.jpg",
@@ -376,8 +417,8 @@
       "Seller": "Duolingo, Inc",
       "Size": "513.7 MB",
       "Category": "Education",
-      "Compatibility": "Requires iOS 17.0 or later.",
-      "Languages": "English and 32 more",
+      "Compatibility": "iPhone: Requires iOS 17.0 or later. | iPad: Requires iPadOS 17.0 or later. | Apple Vision: Requires visionOS 1.0 or later.",
+      "Languages": "English, Arabic, Bengali, Czech, Dutch, Filipino, French, German, Greek, Hindi, Hungarian, Indonesian, Italian, Japanese, Kannada, Korean, Marathi, Polish, Portuguese, Punjabi, Romanian, Russian, Simplified Chinese, Spanish, Swedish, Tamil, Telugu, Thai, Traditional Chinese, Turkish, Ukrainian, Urdu, Vietnamese",
       "Age Rating": "4+",
       "In-App Purchases": "Yes",
       "Copyright": "© 2026 Duolingo, Inc."

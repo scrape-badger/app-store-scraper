@@ -205,7 +205,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/app.mjs) · [cURL](examples/curl/app.sh) · [Output sample](output-samples/app.json) (22 KB)
+[Node.js](examples/nodejs/app.mjs) · [cURL](examples/curl/app.sh) · [Output sample](output-samples/app.json) (24 KB)
 
 ### Get app reviews
 
@@ -316,7 +316,7 @@ response.raise_for_status()
 print(json.dumps(response.json(), indent=2, ensure_ascii=False))
 ```
 
-[Node.js](examples/nodejs/charts.mjs) · [cURL](examples/curl/charts.sh) · [Output sample](output-samples/charts.json) (80 KB)
+[Node.js](examples/nodejs/charts.mjs) · [cURL](examples/curl/charts.sh) · [Output sample](output-samples/charts.json) (78 KB)
 
 ### List genres
 
